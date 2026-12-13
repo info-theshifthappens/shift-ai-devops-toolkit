@@ -1,0 +1,6 @@
+provider,service,cost,currency
+aws,EC2,120,USD
+aws,S3,25,USD
+aws,RDS,80,USD
+azure,Virtual Machines,95,USD
+azure,Blob Storage,30,USD
